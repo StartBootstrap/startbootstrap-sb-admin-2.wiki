@@ -1,1 +1,1 @@
-Hassan Kottie
+Hassan Kotti
